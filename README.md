@@ -16,4 +16,4 @@ A modern responsive portfolio built using HTML, CSS, and JavaScript.
 - Contact Section
 
 ## Live Demo
-https://YOUR-NETLIFY-LINK.netlify.app
+https://mohammedowais-ahmed.netlify.app/
